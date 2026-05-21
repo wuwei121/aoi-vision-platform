@@ -1,0 +1,39 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+!.env.docker.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Runtime uploads and generated detection results
+storage/
+**/storage/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Node / Vite
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+**/.vite/
+
+# Local logs and tooling state
+*.log
+.playwright-mcp/
+
+# Local IDE files
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
